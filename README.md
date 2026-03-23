@@ -1,7 +1,7 @@
 # TFD-Net: A Multimodal Fusion Network for Driver Fatigue Detection via a Wearable Headband
 
 > **Paper:** TFD-Net: A Multimodal Fusion Network for Driver Fatigue Detection via a Wearable Headband  
-> **Status:** Under Review
+<!-- > **Status:** Under Review -->
 
 ---
 
@@ -9,9 +9,9 @@
 
 TFD-Net is a trimodal physiological signal fusion network for real-time driver fatigue detection using a lightweight wearable headband. The model fuses three modalities — EEG, PPG, and IMU — through cross-modal attention and adaptive gating to perform binary classification (Alert vs. Fatigue).
 
-<p align="center">
+<!-- <p align="center">
   <img src="fig/architecture.png" width="720" alt="TFD-Net Architecture"/>
-</p>
+</p> -->
 
 ### Key Features
 
@@ -48,7 +48,3 @@ If you find this work useful, please consider citing our paper:
 *(Citation details will be updated upon publication.)*
 
 ---
-
-## Contact
-
-For questions or collaboration inquiries, please open an issue or contact the corresponding author.
