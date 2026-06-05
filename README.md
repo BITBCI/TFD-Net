@@ -1,6 +1,6 @@
-# TFD-Net: A Multimodal Fusion Network for Driver Fatigue Detection via a Wearable Headband
+# NoFatigueDriving: Adaptive Cross-Modal Fusion for IoT-Enabled Wearable Driver Fatigue Detection
 
-> **Paper:** TFD-Net: A Multimodal Fusion Network for Driver Fatigue Detection via a Wearable Headband  
+> **Paper:** NoFatigueDriving: Adaptive Cross-Modal Fusion for IoT-Enabled Wearable Driver Fatigue Detection 
 <!-- > **Status:** Under Review -->
 
 ---
@@ -36,11 +36,11 @@ This repository currently contains only the README as a placeholder. The full im
 If you find this work useful, please consider citing our paper:
 
 ```bibtex
-@article{tfdnet2025,
-  title   = {TFD-Net: A Multimodal Fusion Network for Driver Fatigue Detection via a Wearable Headband},
+@article{nofatiguedriving2026,
+  title   = {NoFatigueDriving: Adaptive Cross-Modal Fusion for IoT-Enabled Wearable Driver Fatigue Detection},
   author  = {},
   journal = {},
-  year    = {2025},
+  year    = {2026},
   note    = {Under Review}
 }
 ```
